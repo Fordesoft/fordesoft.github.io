@@ -38,10 +38,10 @@
     "soundtrack": "朗朗上口的配乐",
     "pixel_art": "生动的像素艺术",
     "voice_acting": "语音表演",
-    "languages": "英语、西班牙语、日语、中文、葡萄牙语、法语和德语"
+    "languages": "英语、西班牙语、日语、中文、葡萄牙语、法语、德语和挪威语"
   },
   "email_signup": {
-    "title": "在发布时获得通知：",
+    "title": "Fordesoft 发布新游戏时通知我：",
     "email_label": "电子邮件地址",
     "subscribe_button": "通知我"
   },

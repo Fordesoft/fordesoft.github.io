@@ -38,10 +38,10 @@
     "soundtrack": "Catchy soundtrack",
     "pixel_art": "Vibrant pixel art",
     "voice_acting": "Voice acting",
-    "languages": "English, Spanish, Japanese, Chinese, Brazilian Portuguese, French, and German"
+    "languages": "English, Spanish, Japanese, Chinese, Brazilian Portuguese, French, German, and Norwegian"
   },
   "email_signup": {
-    "title": "Get a notification on release:",
+    "title": "Notify me when Fordesoft announces a new game:",
     "email_label": "Email Address",
     "subscribe_button": "Notify me"
   },
