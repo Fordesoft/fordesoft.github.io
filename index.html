@@ -344,6 +344,102 @@
   .ns-button:hover {
     background: #cc0010;
   }
+
+  .ep-card {
+    margin-left: auto; margin-right: auto;
+    width: 420px;
+    background: #202024;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+    color: white;
+    margin-bottom: 10px;
+  }
+
+  .ep-header {
+    display: flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: #121214;
+    font-size: 14px;
+    letter-spacing: 1px;
+  }
+
+  .ep-logo {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+    filter: invert(1);
+  }
+
+  .ep-content {
+    display: flex;
+    padding: 16px;
+    gap: 16px;
+  }
+
+  .ep-image {
+    width: 140px;
+    height: 200px;
+    background: #2a2a2e;
+    border-radius: 6px;
+    background-size: cover;
+    background-position: center;
+  }
+
+  .ep-info {
+    flex: 1;
+  }
+
+  .ep-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 6px;
+  }
+
+  .ep-desc {
+    font-size: 13px;
+    color: #cccccc;
+    margin-bottom: 12px;
+  }
+
+  .ep-price {
+    font-size: 12px;
+    color: #a0a0a0;
+    margin-bottom: 8px;
+  }
+
+  .ep-platforms {
+    font-size: 12px;
+    color: #a0a0a0;
+    margin-bottom: 16px;
+  }
+
+  .ep-button-container {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: #a0a0a0;
+    margin-bottom: 8px;
+    background: #2a2a2e;
+  }
+
+  .ep-button {
+    display: inline-block;
+    background: #0074e4;
+    padding: 10px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background 0.2s ease;
+  }
+
+  .ep-button:hover {
+    background: #005fbb;
+  }
 	</style>
 </head>
 
@@ -370,7 +466,7 @@
 				<p>-</p>
 				<p class="description-small-text" data-translate="strategy_description">Strategic turn-based combat that rewards you with extra turns as you exploit enemies' weaknesses.</p>
 				<p>-</p>
-				<p class="description-small-text" data-translate="release_info">Out now on PlayStation 4 &amp; 5 and Nintendo Switch.  Coming soon to Steam, Epic, and mobile.</p>
+				<p class="description-small-text" data-translate="release_info">Out now on PlayStation 4 &amp; 5, Nintendo Switch, and Epic.  Coming soon to Steam and mobile.</p>
 
 				<a href="https://fordesoft.com/strategy-guides/eternal-exodus/cover" target="_blank"><img src="images/strategy-guide.png" alt="Strategy Guide"></a><br>
 				<span style=font-size: 18px;">Free strategy guide now available!</span>
@@ -454,7 +550,34 @@
 				</div>
 			</div>
 
-			<iframe src="https://store.steampowered.com/widget/1009410/" frameborder="0" width="646" height="190"></iframe>
+			<div class="ep-card">
+				<div class="ep-header">
+				  <img class="ep-logo" src="https://upload.wikimedia.org/wikipedia/commons/3/31/Epic_Games_logo.svg" alt="Epic">
+				  EPIC GAMES STORE
+				</div>
+
+				<div class="ep-content">
+				  <div class="ep-image" style="background-image: url('/images/ps-background.png');"></div>
+
+				  <div class="ep-info">
+					<div class="ep-title">Eternal Exodus</div>
+					<div class="ep-desc">
+					  A story-driven 2D monster-catching RPG set in the afterlife. Catch, fuse, and battle demons.
+					</div>
+
+					<div class="ep-price">$19.99</div>
+
+					<div class="ep-platforms">Windows • Mac</div>
+
+					<div class="ep-button-container">
+						<span>Available now</span>
+						<a class="ep-button" href="https://store.epicgames.com/p/eternal-exodus-3e2f8d" target="_blank">
+						Get It Now
+						</a>
+					</div>
+				  </div>
+				</div>
+			</div>
 
 			<!--
 			<div>
